@@ -1,0 +1,9 @@
+{
+  "name": "Studio Room 2.0 — Interiores 3D",
+  "short_name": "Studio Room",
+  "description": "Estúdio 2D/3D de arquitetura de interiores, iluminação PBR e quantitativo automático.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14151b",
+  "theme_color": "#a99af4"
+}
